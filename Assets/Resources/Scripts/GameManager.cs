@@ -3,20 +3,25 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
+    public static bool IsPaused = false;
 
     private void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
         Instance = this;
     }
 
     /* =========================================================
-     * cardGame ─ 翻牌遊戲完整結構
+     * cardGame ─ 翻牌遊戲完整結構（完全保留）
      * ========================================================= */
 
     [Header("cardGame - UI / 系統")]
@@ -44,8 +49,12 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        SetupCardToBePutIn();
-        GenerateRandomCard();
+        // ⚠️ cardGame 才需要
+        if (positions != null && positions.Length > 0)
+        {
+            SetupCardToBePutIn();
+            GenerateRandomCard();
+        }
     }
 
     /* ---------- 卡牌生成 ---------- */
@@ -53,7 +62,6 @@ public class GameManager : MonoBehaviour
     void SetupCardToBePutIn()
     {
         cardToBePutIn.Clear();
-
         Array array = Enum.GetValues(typeof(CardPattern));
         foreach (var item in array)
             cardToBePutIn.Add((CardPattern)item);
@@ -90,15 +98,14 @@ public class GameManager : MonoBehaviour
         Card cardComp = card.GetComponent<Card>();
         cardComp.cardPattern = pattern;
 
-        // 圖片
         GameObject graphic = Instantiate(Resources.Load<GameObject>("Prefabs/pic"));
         graphic.GetComponent<Image>().sprite =
-        Resources.Load<Sprite>("Images/" + pattern);
+            Resources.Load<Sprite>("Images/" + pattern);
+
         graphic.transform.SetParent(card.transform);
-        graphic.transform.SetSiblingIndex(1); // ★ 這行是關鍵
+        graphic.transform.SetSiblingIndex(1);
         graphic.transform.localPosition = new Vector3(0, 0, 0.1f);
 
-        // Button
         Button btn = card.GetComponent<Button>();
         if (btn != null)
             cardSave.Add(btn);
@@ -114,49 +121,58 @@ public class GameManager : MonoBehaviour
             cardComparison.Add(card);
     }
 
-public void CompareCardInList()
-{
-    if (!ReadyToCompareCard) return;
-
-    DisableAllButtons();
-
-    if (cardComparison[0].cardPattern == cardComparison[1].cardPattern)
+    public void CompareCardInList()
     {
-        foreach (var card in cardComparison)
-            card.cardState = CardState.配對成功;
+        if (!ReadyToCompareCard) return;
 
-        matchedCardCount += 2;
-        ClearCardComparison();
+        DisableAllButtons();
 
-        // ✅ 關卡完成判斷
-        if (matchedCardCount >= positions.Length * 2)
+        if (cardComparison[0].cardPattern == cardComparison[1].cardPattern)
         {
-            // 🔒 防呆：避免 timeControl 炸掉
-            float timeLeft = 0f;
-            if (timeControl.Instance != null)
+            foreach (var card in cardComparison)
+                card.cardState = CardState.配對成功;
+
+            matchedCardCount += 2;
+            ClearCardComparison();
+
+            // ✅ 完成條件
+            if (matchedCardCount >= positions.Length)
             {
-                timeLeft = timeControl.Instance.currentTime;
-                timeControl.Instance.StopGameTime(); // ⏸ 停止倒數
+                float timeLeft = timeControl.Instance != null
+                    ? timeControl.Instance.currentTime
+                    : 0f;
+
+                if (timeControl.Instance != null)
+                    timeControl.Instance.StopGameTime();
+
+                string grade = CalculateScore(timeLeft, matchedCardCount);
+                var rewards = GetRewards(grade);
+
+                scorePanelManager.Show(
+                    timeLeft,
+                    grade,
+                    rewards,
+                    ProceedToNextStage
+                );
             }
-
-            string grade = CalculateScore(timeLeft, matchedCardCount);
-            var rewards = GetRewards(grade);
-
-            // ✅ 顯示結算面板
-            scorePanelManager.Show(
-                timeLeft,
-                grade,
-                rewards,
-                ProceedToNextStage
-            );
+        }
+        else
+        {
+            StartCoroutine(MissMatchCard());
         }
     }
-    else
-    {
-        StartCoroutine(MissMatchCard());
-    }
-}
 
+    public void cardShowGameOver()
+    {
+        if (scorePanelManager == null) return;
+
+        scorePanelManager.Show(
+            0f,
+            "Fail",
+            new List<RewardData>(),
+            null
+        );
+    }
 
     IEnumerator MissMatchCard()
     {
@@ -188,20 +204,6 @@ public void CompareCardInList()
     {
         foreach (var btn in cardSave)
             btn.interactable = true;
-    }
-
-    /* ---------- 結算 ---------- */
-
-    void OnAllMatched()
-    {
-        float timeLeft = timeControl.Instance != null
-            ? timeControl.Instance.currentTime
-            : 0f;
-
-        string grade = CalculateScore(timeLeft, matchedCardCount);
-        var rewards = GetRewards(grade);
-
-        scorePanelManager.Show(timeLeft, grade, rewards, ProceedToNextStage);
     }
 
     string CalculateScore(float timeLeft, int matchCount)
@@ -239,20 +241,63 @@ public void CompareCardInList()
     }
 
     /* =========================================================
-     * coinGame / 共用 API（給別的 Scene 用）
+     * coinGame / 共用 API（補齊）
      * ========================================================= */
+
+    [Header("coinGame")]
+    public GameObject gameOverUI;
+    public obstacleManager obstacleManagerInstance;
 
     public void ShowGameOver()
     {
-        Debug.Log("Game Over (GameManager)");
+        IsPaused = true;
+
+        if (timeControl.Instance != null)
+            timeControl.Instance.StopGameTime();
+
+        if (obstacleManagerInstance != null)
+            obstacleManagerInstance.StopSpawn();
+
+        if (gameOverUI != null)
+            gameOverUI.SetActive(true);
     }
 
     public void ResetGame()
     {
+        IsPaused = false;
+
+        if (gameOverUI != null)
+            gameOverUI.SetActive(false);
+
         if (timeControl.Instance != null)
             timeControl.Instance.ResetTime();
 
         if (timer.Instance != null)
             timer.Instance.ResetAndPlay();
+
+        if (obstacleManagerInstance != null)
+            obstacleManagerInstance.StopSpawn();
+    }
+
+    public void PauseGame()
+    {
+        IsPaused = true;
+
+        if (timeControl.Instance != null)
+            timeControl.Instance.StopGameTime();
+
+        if (obstacleManagerInstance != null)
+            obstacleManagerInstance.StopSpawn();
+    }
+
+    public void ResumeGame()
+    {
+        IsPaused = false;
+
+        if (timeControl.Instance != null)
+            timeControl.Instance.StartGameTime();
+
+        if (obstacleManagerInstance != null)
+            obstacleManagerInstance.ResumeSpawn();
     }
 }

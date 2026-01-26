@@ -11,13 +11,13 @@ C:\Program Files\Unity\Hub\Editor\2022.3.62f2\Editor\Unity.exe
 -name
 AssetImportWorker0
 -projectPath
-C:/Users/User/Documents/GitHub/html5_Game
+C:/Users/User/Documents/GitHub/html5_game
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-64091
-Successfully changed project path to: C:/Users/User/Documents/GitHub/html5_Game
-C:/Users/User/Documents/GitHub/html5_Game
+61726
+Successfully changed project path to: C:/Users/User/Documents/GitHub/html5_game
+C:/Users/User/Documents/GitHub/html5_game
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -49,19 +49,19 @@ C:/Users/User/Documents/GitHub/html5_Game
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [13672]  Target information:
+Player connection [25392]  Target information:
 
-Player connection [13672]  * "[IP] 192.168.1.109 [Port] 0 [Flags] 2 [Guid] 2259448287 [EditorId] 2259448287 [Version] 1048832 [Id] WindowsEditor(7,RIPGUBJP17L51) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [25392]  * "[IP] 192.168.1.109 [Port] 0 [Flags] 2 [Guid] 4158283738 [EditorId] 4158283738 [Version] 1048832 [Id] WindowsEditor(7,RIPGUBJP17L51) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [13672] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [13672] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [25392] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25392] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-Refreshing native plugins compatible for Editor in 8.25 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 8.70 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.62f2 (7670c08855a9)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/User/Documents/GitHub/html5_Game/Assets
+[Subsystems] Discovering subsystems at path C:/Users/User/Documents/GitHub/html5_game/Assets
 GfxDevice: creating device client; threaded=0; jobified=0
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
@@ -74,7 +74,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56680
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56392
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
@@ -83,7 +83,7 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2/
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-Registered in 0.008739 seconds.
+Registered in 0.008341 seconds.
 - Loaded All Assemblies, in  0.267 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
@@ -91,39 +91,39 @@ Native extension for WindowsStandalone target not found
 [usbmuxd] Listen thread started
 Native extension for iOS target not found
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 198 ms
+Android Extension - Scanning For ADB Devices 212 ms
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.420 seconds
-Domain Reload Profiling: 686ms
-	BeginReloadAssembly (82ms)
+- Finished resetting the current domain, in  0.448 seconds
+Domain Reload Profiling: 715ms
+	BeginReloadAssembly (74ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
 	RebuildCommonClasses (25ms)
-	RebuildNativeTypeToScriptingClass (7ms)
+	RebuildNativeTypeToScriptingClass (8ms)
 	initialDomainReloadingComplete (43ms)
-	LoadAllAssembliesAndSetupDomain (110ms)
-		LoadAssemblies (82ms)
+	LoadAllAssembliesAndSetupDomain (117ms)
+		LoadAssemblies (74ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (107ms)
-			TypeCache.Refresh (105ms)
-				TypeCache.ScanAssembly (96ms)
+		AnalyzeDomain (114ms)
+			TypeCache.Refresh (112ms)
+				TypeCache.ScanAssembly (101ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (421ms)
+	FinalizeReload (448ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (389ms)
+		SetupLoadedEditorAssemblies (412ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (268ms)
-			SetLoadedEditorAssemblies (4ms)
+			InitializePlatformSupportModulesInManaged (282ms)
+			SetLoadedEditorAssemblies (3ms)
 			RefreshPlugins (0ms)
 			BeforeProcessingInitializeOnLoad (2ms)
-			ProcessInitializeOnLoadAttributes (84ms)
+			ProcessInitializeOnLoadAttributes (92ms)
 			ProcessInitializeOnLoadMethodAttributes (32ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
@@ -133,7 +133,7 @@ Domain Reload Profiling: 686ms
 Worker process is ready to serve import requests
 Caller must complete domain reload
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.458 seconds
+- Loaded All Assemblies, in  0.453 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Native extension for iOS target not found
@@ -141,52 +141,52 @@ Native extension for Android target not found
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.419 seconds
-Domain Reload Profiling: 875ms
-	BeginReloadAssembly (104ms)
+- Finished resetting the current domain, in  0.450 seconds
+Domain Reload Profiling: 901ms
+	BeginReloadAssembly (112ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (4ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (20ms)
+		CreateAndSetChildDomain (23ms)
 	RebuildCommonClasses (23ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (295ms)
-		LoadAssemblies (250ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (277ms)
+		LoadAssemblies (240ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (102ms)
-			TypeCache.Refresh (88ms)
-				TypeCache.ScanAssembly (77ms)
+		AnalyzeDomain (94ms)
+			TypeCache.Refresh (79ms)
+				TypeCache.ScanAssembly (68ms)
 			ScanForSourceGeneratedMonoScriptInfo (11ms)
 			ResolveRequiredComponents (2ms)
-	FinalizeReload (419ms)
+	FinalizeReload (450ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (319ms)
+		SetupLoadedEditorAssemblies (339ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (25ms)
+			InitializePlatformSupportModulesInManaged (28ms)
 			SetLoadedEditorAssemblies (3ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (45ms)
-			ProcessInitializeOnLoadAttributes (214ms)
-			ProcessInitializeOnLoadMethodAttributes (29ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (226ms)
+			ProcessInitializeOnLoadMethodAttributes (32ms)
 			AfterProcessingInitializeOnLoad (4ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (5ms)
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
-Refreshing native plugins compatible for Editor in 2.91 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 2.45 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 2543 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 49 unused Assets / (3.4 MB). Loaded Objects now: 3003.
 Memory consumption went from 127.2 MB to 123.8 MB.
-Total: 3.710900 ms (FindLiveObjects: 0.276600 ms CreateObjectMapping: 0.060200 ms MarkObjects: 2.590000 ms  DeleteObjects: 0.782900 ms)
+Total: 5.255300 ms (FindLiveObjects: 0.363200 ms CreateObjectMapping: 0.063800 ms MarkObjects: 3.538100 ms  DeleteObjects: 1.288800 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
@@ -204,117 +204,99 @@ AssetImportParameters requested are different than current active one (requested
   custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 66796.652805 seconds.
-  path: Assets/Resources/Scripts/GameManager.cs
-  artifactKey: Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/GameManager.cs using Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '63ab4f9025c844c575de9f7e02f1ed10') in 0.002627 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources
-  artifactKey: Guid(b1a65d849b113b3418100453b3cad1dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources using Guid(b1a65d849b113b3418100453b3cad1dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'e58bf99b057938c7c08e982bf914fdf8') in 0.000435 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 0.000063 seconds.
+  Time since last request: 413849.395797 seconds.
   path: Assets/Resources/DOTweenSettings.asset
   artifactKey: Guid(ea317fbf8513ded4295ce15d37cb7611) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Start importing Assets/Resources/DOTweenSettings.asset using Guid(ea317fbf8513ded4295ce15d37cb7611) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '38111fc517e9cfb3dad4727104986ac1') in 0.007027 seconds
+ -> (artifact id: '38111fc517e9cfb3dad4727104986ac1') in 0.011611 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000087 seconds.
+  Time since last request: 1.472794 seconds.
   path: Assets/Resources/Scripts
   artifactKey: Guid(d4d23d1d98af18b4eab2143161a77b41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Start importing Assets/Resources/Scripts using Guid(d4d23d1d98af18b4eab2143161a77b41) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'b60a4faf3a684507ac0403d5e7041fa2') in 0.000547 seconds
+ -> (artifact id: 'b60a4faf3a684507ac0403d5e7041fa2') in 0.000456 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 14.434260 seconds.
+  Time since last request: 0.947993 seconds.
+  path: Assets/Resources/Scripts/cardGameScript
+  artifactKey: Guid(74c189a0adc33a6489e595b291e81257) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/cardGameScript using Guid(74c189a0adc33a6489e595b291e81257) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c1a50bf0232ab67e485d9a8fd79cac35') in 0.000617 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.829759 seconds.
+  path: Assets/Resources/Scripts/cardGameScript/Card.cs
+  artifactKey: Guid(e67819a23b53fee4f9e236d9492f08e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/cardGameScript/Card.cs using Guid(e67819a23b53fee4f9e236d9492f08e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e22bf72c074558a516d96b4bc27228fd') in 0.000859 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 10.512464 seconds.
+  path: Assets/Resources/Scripts/cardGameScript/ScorePanelManager.cs
+  artifactKey: Guid(5afe1fcc88a2d5741a6c08e89e7cc610) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/cardGameScript/ScorePanelManager.cs using Guid(5afe1fcc88a2d5741a6c08e89e7cc610) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '07b0598a65cea05f55b145c78840e71d') in 0.000441 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 11.496319 seconds.
+  path: Assets/Resources/Scripts/cardGameScript/timeControl.cs
+  artifactKey: Guid(13a4db215b12d544cad15255a20f178f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/cardGameScript/timeControl.cs using Guid(13a4db215b12d544cad15255a20f178f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2b52ed418c368df7b5bd086738257f7d') in 0.000533 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.607562 seconds.
+  path: Assets/Resources/Scripts/cardGameScript/timer.cs
+  artifactKey: Guid(82eb7c6bbe41b1b4d91f5b5b7d1b0237) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/cardGameScript/timer.cs using Guid(82eb7c6bbe41b1b4d91f5b5b7d1b0237) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '78fc6a5044db5c58fd64c898d792807d') in 0.000429 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 52.680830 seconds.
   path: Assets/Resources/Scripts/GameManager.cs
   artifactKey: Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Start importing Assets/Resources/Scripts/GameManager.cs using Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '5f668d11a2737b96b58bb313ae742227') in 0.000744 seconds
+ -> (artifact id: '0ab615d22e8d6b412b486b334315cb11') in 0.000491 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 2.787650 seconds.
-  path: Assets/Resources/Scenes
-  artifactKey: Guid(64863545a975e1a458ecddfed22d6918) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scenes using Guid(64863545a975e1a458ecddfed22d6918) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '4d2bd413252a2b1abf85c792ea6213ff') in 0.000621 seconds
+  Time since last request: 62.557297 seconds.
+  path: Assets/Resources/Scripts/GameManager.cs
+  artifactKey: Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/GameManager.cs using Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '759633f42ac84d9d9b7ab06142355da5') in 0.000604 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 1.156486 seconds.
-  path: Assets/Resources/Scenes/cardGameScene.unity
-  artifactKey: Guid(2cda990e2423bbf4892e6590ba056729) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scenes/cardGameScene.unity using Guid(2cda990e2423bbf4892e6590ba056729) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'f51b6a15b0c02c572adc84170ca3c9bc') in 0.000707 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 683.684500 seconds.
-  path: Assets/Resources/Scripts/coinGameScript
-  artifactKey: Guid(56b0042ff81ab2746b1eee44eb2a5128) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/coinGameScript using Guid(56b0042ff81ab2746b1eee44eb2a5128) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'a5dffc413e4fa5539f9bcfef2db7d130') in 0.000949 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 4.238061 seconds.
-  path: Assets/Resources/Scripts/coinGameScript/playerController.cs
-  artifactKey: Guid(52ae69e80b39f8a46bae5d258ed194b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/coinGameScript/playerController.cs using Guid(52ae69e80b39f8a46bae5d258ed194b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '3484954175184300779a768e22633a99') in 0.000825 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 30.804668 seconds.
-  path: Assets/Resources/Scripts/coinGameScript/playerController.cs
-  artifactKey: Guid(52ae69e80b39f8a46bae5d258ed194b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/coinGameScript/playerController.cs using Guid(52ae69e80b39f8a46bae5d258ed194b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'af9f9f4f8ea5ec7f4cdbc48abff20773') in 0.000782 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 17.887588 seconds.
-  path: Assets/Resources/Scripts/coinGameScript/GameOverScene.cs
-  artifactKey: Guid(55ace05536fc97544a6c4e2213c4e59f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/coinGameScript/GameOverScene.cs using Guid(55ace05536fc97544a6c4e2213c4e59f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '59dbb5d77c3e658e1989c8950d62f532') in 0.000506 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 13.695346 seconds.
-  path: Assets/Resources/Scripts/coinGameScript/GameOverScene.cs
-  artifactKey: Guid(55ace05536fc97544a6c4e2213c4e59f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/coinGameScript/GameOverScene.cs using Guid(55ace05536fc97544a6c4e2213c4e59f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '939d576c9f8eb83bfc3a9dcd4b14846d') in 0.000809 seconds
+  Time since last request: 68.443544 seconds.
+  path: Assets/Resources/Scripts/GameManager.cs
+  artifactKey: Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/GameManager.cs using Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b5969e54d3fbc301ba8bc968a07f71d1') in 0.000813 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 Caller must complete domain reload
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.528 seconds
+- Loaded All Assemblies, in  0.609 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Native extension for iOS target not found
@@ -322,100 +304,82 @@ Native extension for Android target not found
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.406 seconds
-Domain Reload Profiling: 933ms
-	BeginReloadAssembly (311ms)
+- Finished resetting the current domain, in  0.413 seconds
+Domain Reload Profiling: 1020ms
+	BeginReloadAssembly (365ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (200ms)
+		DisableScriptedObjects (252ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (29ms)
-	RebuildCommonClasses (23ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (166ms)
-		LoadAssemblies (208ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (187ms)
+		LoadAssemblies (230ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (16ms)
-			TypeCache.Refresh (6ms)
+		AnalyzeDomain (17ms)
+			TypeCache.Refresh (8ms)
 				TypeCache.ScanAssembly (0ms)
 			ScanForSourceGeneratedMonoScriptInfo (6ms)
 			ResolveRequiredComponents (2ms)
-	FinalizeReload (406ms)
+	FinalizeReload (413ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (294ms)
+		SetupLoadedEditorAssemblies (301ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (27ms)
+			InitializePlatformSupportModulesInManaged (25ms)
 			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (44ms)
-			ProcessInitializeOnLoadAttributes (192ms)
-			ProcessInitializeOnLoadMethodAttributes (23ms)
-			AfterProcessingInitializeOnLoad (5ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (198ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (4ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+		AwakeInstancesAfterBackupRestoration (10ms)
 Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 2.62 ms, found 3 plugins.
+Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 3.52 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 2503 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3009.
 Memory consumption went from 118.5 MB to 115.1 MB.
-Total: 3.527600 ms (FindLiveObjects: 0.217100 ms CreateObjectMapping: 0.068000 ms MarkObjects: 2.505500 ms  DeleteObjects: 0.735900 ms)
+Total: 3.719700 ms (FindLiveObjects: 0.238400 ms CreateObjectMapping: 0.051400 ms MarkObjects: 2.594800 ms  DeleteObjects: 0.834200 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
   custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
   custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
   custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
   custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
   custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
   custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 63c50a8352375c3ad17a24c6b91f4fb7 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
   custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
+========================================================================
+Received Import Request.
+  Time since last request: 39.466110 seconds.
+  path: Assets/Resources/Scripts/GameManager.cs
+  artifactKey: Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Scripts/GameManager.cs using Guid(2c49bbd20704c8940808b9ea9c2555ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fe1f1c7fdb06d19e710c4335a5c68fda') in 0.002703 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 Caller must complete domain reload
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.302 seconds
+- Loaded All Assemblies, in  0.320 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Native extension for iOS target not found
@@ -423,339 +387,221 @@ Native extension for Android target not found
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.632 seconds
-Domain Reload Profiling: 933ms
-	BeginReloadAssembly (111ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (25ms)
-	RebuildCommonClasses (22ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (18ms)
-	LoadAllAssembliesAndSetupDomain (143ms)
-		LoadAssemblies (193ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (633ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (322ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (26ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (46ms)
-			ProcessInitializeOnLoadAttributes (217ms)
-			ProcessInitializeOnLoadMethodAttributes (25ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (10ms)
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 2.90 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3013.
-Memory consumption went from 118.8 MB to 115.4 MB.
-Total: 3.484700 ms (FindLiveObjects: 0.205400 ms CreateObjectMapping: 0.037800 ms MarkObjects: 2.498200 ms  DeleteObjects: 0.742200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 63c50a8352375c3ad17a24c6b91f4fb7 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.336 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.605 seconds
-Domain Reload Profiling: 939ms
-	BeginReloadAssembly (118ms)
+- Finished resetting the current domain, in  0.637 seconds
+Domain Reload Profiling: 955ms
+	BeginReloadAssembly (112ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (8ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (26ms)
-	RebuildCommonClasses (22ms)
+	RebuildCommonClasses (21ms)
 	RebuildNativeTypeToScriptingClass (7ms)
 	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (167ms)
-		LoadAssemblies (210ms)
+	LoadAllAssembliesAndSetupDomain (158ms)
+		LoadAssemblies (206ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (16ms)
-			TypeCache.Refresh (7ms)
+		AnalyzeDomain (8ms)
+			TypeCache.Refresh (5ms)
 				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (6ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (2ms)
-	FinalizeReload (606ms)
+	FinalizeReload (637ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (294ms)
+		SetupLoadedEditorAssemblies (318ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (26ms)
+			InitializePlatformSupportModulesInManaged (27ms)
 			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (44ms)
-			ProcessInitializeOnLoadAttributes (194ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (214ms)
 			ProcessInitializeOnLoadMethodAttributes (22ms)
 			AfterProcessingInitializeOnLoad (4ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (10ms)
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 3.44 ms, found 3 plugins.
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 4.95 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3017.
-Memory consumption went from 118.8 MB to 115.4 MB.
-Total: 3.394800 ms (FindLiveObjects: 0.197500 ms CreateObjectMapping: 0.054900 ms MarkObjects: 2.423900 ms  DeleteObjects: 0.717800 ms)
+Unloading 2503 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3013.
+Memory consumption went from 118.5 MB to 115.1 MB.
+Total: 5.310700 ms (FindLiveObjects: 0.384300 ms CreateObjectMapping: 0.196500 ms MarkObjects: 3.816000 ms  DeleteObjects: 0.912400 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
   custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
   custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
   custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
   custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
   custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
   custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
   custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Import Request.
-  Time since last request: 375.716339 seconds.
-  path: Assets/Resources/Images
-  artifactKey: Guid(3d7d52a436265544bb945ea898ad0c62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images using Guid(3d7d52a436265544bb945ea898ad0c62) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'b26a907efbb7bab84d78758bcdd2a0f3') in 0.009387 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 0.033955 seconds.
-  path: Assets/Resources/Images/back.png
-  artifactKey: Guid(80e930f0fe8ee3a47a005648676c5b75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/back.png using Guid(80e930f0fe8ee3a47a005648676c5b75) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '0ddb6c3a6ad0c7fc26d006dc3bbb93bb') in 0.111073 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Resources/Images/five.png
-  artifactKey: Guid(e421cce77abdad34193f2f78d1799b04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/five.png using Guid(e421cce77abdad34193f2f78d1799b04) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '8fe9c975c1e0805a02fc768b6260f6f0') in 0.030814 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000059 seconds.
-  path: Assets/Resources/Images/eight.png
-  artifactKey: Guid(8c438a20fa9b080488c313c3185e4e42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/eight.png using Guid(8c438a20fa9b080488c313c3185e4e42) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '2195cc4f95ac9e745a13e3ac798f521e') in 0.018268 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Resources/Images/two.png
-  artifactKey: Guid(7faa4293f117405468eaf03af38503bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/two.png using Guid(7faa4293f117405468eaf03af38503bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '18f88be1ff3cb8e0dddc668f5481e70e') in 0.018301 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Images/seven.png
-  artifactKey: Guid(359ccc5f7ed9ea748b9e335e9fd91d22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/seven.png using Guid(359ccc5f7ed9ea748b9e335e9fd91d22) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '409d0f9d0702d336cc69879dd3d3a509') in 0.016791 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Resources/Images/six.png
-  artifactKey: Guid(db81d95dc5f2f544e8f3b4e20a09111f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/six.png using Guid(db81d95dc5f2f544e8f3b4e20a09111f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '5f93f2433a9814e192ef26e36dd96739') in 0.018450 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 1.386437 seconds.
-  path: Assets/Resources/Images/cards
-  artifactKey: Guid(680c98420c628d14eb75c6f12ff35f84) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/cards using Guid(680c98420c628d14eb75c6f12ff35f84) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'a2c0cb640695fe9d5b9baa9959a4f041') in 0.000497 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 0.060622 seconds.
-  path: Assets/Resources/Images/cards/back.png
-  artifactKey: Guid(7222cbdc5ed31934d8c5f94314c5f3b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/cards/back.png using Guid(7222cbdc5ed31934d8c5f94314c5f3b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '4c9d3f44c0162e715c1e99fa8185111b') in 0.022589 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Images/cards/one.png
-  artifactKey: Guid(d672ebbd165228941b17f9fbb12f7cb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/cards/one.png using Guid(d672ebbd165228941b17f9fbb12f7cb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'b230993f6e1aa57a669c212f1b8b44b9') in 0.021950 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Images/cards/five.png
-  artifactKey: Guid(6fc26b5825faada4e9bd9a3272111203) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/cards/five.png using Guid(6fc26b5825faada4e9bd9a3272111203) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'ba83c9b21094b4eb5d3246a35fe9aff9') in 0.023153 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Images/cards/ten.png
-  artifactKey: Guid(17047ecae69cc5f4f8940c217d35107a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/cards/ten.png using Guid(17047ecae69cc5f4f8940c217d35107a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '0f6b373521449c83a662033a959c6274') in 0.018995 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Resources/Images/cards/six.png
-  artifactKey: Guid(7b1ee3d3b95131c45866aca4dbb035f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/cards/six.png using Guid(7b1ee3d3b95131c45866aca4dbb035f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'bccb5bbe26fe39d3580d5dae9c8aebbe') in 0.018466 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Resources/Images/cards/three.png
-  artifactKey: Guid(8efa82f9bdb7d7a4fbc015ea973c73fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Images/cards/three.png using Guid(8efa82f9bdb7d7a4fbc015ea973c73fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'ec1fd98aee11a4909c88db7c45f39382') in 0.022532 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
 ========================================================================
 Received Prepare
 Caller must complete domain reload
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.322 seconds
+- Loaded All Assemblies, in  0.323 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.644 seconds
+Domain Reload Profiling: 965ms
+	BeginReloadAssembly (114ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (154ms)
+		LoadAssemblies (198ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (8ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (644ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (325ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (27ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (219ms)
+			ProcessInitializeOnLoadMethodAttributes (26ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 3.38 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3017.
+Memory consumption went from 118.7 MB to 115.4 MB.
+Total: 3.756500 ms (FindLiveObjects: 0.240700 ms CreateObjectMapping: 0.056800 ms MarkObjects: 2.569900 ms  DeleteObjects: 0.888100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.361 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.649 seconds
+Domain Reload Profiling: 1009ms
+	BeginReloadAssembly (123ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (175ms)
+		LoadAssemblies (221ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (17ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (6ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (650ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (325ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (30ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (214ms)
+			ProcessInitializeOnLoadMethodAttributes (25ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 2.75 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3021.
+Memory consumption went from 118.7 MB to 115.4 MB.
+Total: 3.749800 ms (FindLiveObjects: 0.194700 ms CreateObjectMapping: 0.039400 ms MarkObjects: 2.565200 ms  DeleteObjects: 0.949000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.319 seconds
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Native extension for iOS target not found
@@ -764,94 +610,141 @@ Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
 - Finished resetting the current domain, in  0.639 seconds
-Domain Reload Profiling: 959ms
-	BeginReloadAssembly (116ms)
+Domain Reload Profiling: 957ms
+	BeginReloadAssembly (109ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (8ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (30ms)
+		CreateAndSetChildDomain (26ms)
 	RebuildCommonClasses (21ms)
 	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (156ms)
-		LoadAssemblies (203ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (161ms)
+		LoadAssemblies (206ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (7ms)
-			TypeCache.Refresh (4ms)
+		AnalyzeDomain (8ms)
+			TypeCache.Refresh (5ms)
 				TypeCache.ScanAssembly (0ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (2ms)
 	FinalizeReload (639ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (310ms)
+		SetupLoadedEditorAssemblies (319ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (26ms)
-			SetLoadedEditorAssemblies (3ms)
+			InitializePlatformSupportModulesInManaged (33ms)
+			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (42ms)
-			ProcessInitializeOnLoadAttributes (210ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (209ms)
 			ProcessInitializeOnLoadMethodAttributes (23ms)
-			AfterProcessingInitializeOnLoad (5ms)
+			AfterProcessingInitializeOnLoad (4ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (8ms)
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+		AwakeInstancesAfterBackupRestoration (9ms)
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 3.93 ms, found 3 plugins.
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 3.15 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2503 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3030.
-Memory consumption went from 122.9 MB to 119.5 MB.
-Total: 4.784300 ms (FindLiveObjects: 0.246200 ms CreateObjectMapping: 0.073600 ms MarkObjects: 3.421600 ms  DeleteObjects: 1.041300 ms)
+Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3025.
+Memory consumption went from 118.8 MB to 115.4 MB.
+Total: 3.549600 ms (FindLiveObjects: 0.230300 ms CreateObjectMapping: 0.058000 ms MarkObjects: 2.420400 ms  DeleteObjects: 0.839800 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
   custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
   custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
   custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
   custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
   custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
   custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
   custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.313 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.651 seconds
+Domain Reload Profiling: 963ms
+	BeginReloadAssembly (110ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (153ms)
+		LoadAssemblies (200ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (8ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (652ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (332ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (28ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (51ms)
+			ProcessInitializeOnLoadAttributes (218ms)
+			ProcessInitializeOnLoadMethodAttributes (26ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 4.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3029.
+Memory consumption went from 118.8 MB to 115.4 MB.
+Total: 3.682300 ms (FindLiveObjects: 0.229200 ms CreateObjectMapping: 0.056700 ms MarkObjects: 2.499500 ms  DeleteObjects: 0.895600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
 ========================================================================
 Received Prepare
 Caller must complete domain reload
@@ -864,927 +757,308 @@ Native extension for Android target not found
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.625 seconds
-Domain Reload Profiling: 931ms
-	BeginReloadAssembly (111ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (27ms)
-	RebuildCommonClasses (21ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (21ms)
-	LoadAllAssembliesAndSetupDomain (145ms)
-		LoadAssemblies (191ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (625ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (327ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (29ms)
-			SetLoadedEditorAssemblies (4ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (49ms)
-			ProcessInitializeOnLoadAttributes (219ms)
-			ProcessInitializeOnLoadMethodAttributes (21ms)
-			AfterProcessingInitializeOnLoad (4ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (8ms)
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 3.30 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3034.
-Memory consumption went from 123.2 MB to 119.8 MB.
-Total: 3.954800 ms (FindLiveObjects: 0.222200 ms CreateObjectMapping: 0.050800 ms MarkObjects: 2.900300 ms  DeleteObjects: 0.780700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Import Request.
-  Time since last request: 212.708556 seconds.
-  path: Assets/Resources/Scripts/cardGameScript
-  artifactKey: Guid(74c189a0adc33a6489e595b291e81257) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/cardGameScript using Guid(74c189a0adc33a6489e595b291e81257) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'c1a50bf0232ab67e485d9a8fd79cac35') in 0.006402 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 3.719580 seconds.
-  path: Assets/Resources/Scripts/cardGameScript/Card.cs
-  artifactKey: Guid(e67819a23b53fee4f9e236d9492f08e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/cardGameScript/Card.cs using Guid(e67819a23b53fee4f9e236d9492f08e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: 'e22bf72c074558a516d96b4bc27228fd') in 0.000740 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.322 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.586 seconds
-Domain Reload Profiling: 907ms
-	BeginReloadAssembly (116ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (9ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (27ms)
-	RebuildCommonClasses (21ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (155ms)
-		LoadAssemblies (198ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (14ms)
-			TypeCache.Refresh (6ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (6ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (587ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (291ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (24ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (42ms)
-			ProcessInitializeOnLoadAttributes (192ms)
-			ProcessInitializeOnLoadMethodAttributes (24ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 2.57 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2503 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3038.
-Memory consumption went from 122.9 MB to 119.5 MB.
-Total: 3.195200 ms (FindLiveObjects: 0.172000 ms CreateObjectMapping: 0.037400 ms MarkObjects: 2.296400 ms  DeleteObjects: 0.688500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.308 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.617 seconds
-Domain Reload Profiling: 923ms
-	BeginReloadAssembly (109ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (27ms)
-	RebuildCommonClasses (20ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (149ms)
-		LoadAssemblies (194ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (618ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (308ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (28ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (48ms)
-			ProcessInitializeOnLoadAttributes (202ms)
-			ProcessInitializeOnLoadMethodAttributes (22ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 2.77 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3042.
-Memory consumption went from 123.2 MB to 119.8 MB.
-Total: 3.603400 ms (FindLiveObjects: 0.284300 ms CreateObjectMapping: 0.064500 ms MarkObjects: 2.385300 ms  DeleteObjects: 0.868700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.355 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.654 seconds
-Domain Reload Profiling: 1008ms
-	BeginReloadAssembly (114ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (9ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (26ms)
-	RebuildCommonClasses (26ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (19ms)
-	LoadAllAssembliesAndSetupDomain (186ms)
-		LoadAssemblies (234ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (7ms)
-			TypeCache.Refresh (3ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (655ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (333ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (28ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (49ms)
-			ProcessInitializeOnLoadAttributes (222ms)
-			ProcessInitializeOnLoadMethodAttributes (26ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 3.26 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3046.
-Memory consumption went from 123.2 MB to 119.8 MB.
-Total: 3.695400 ms (FindLiveObjects: 0.337600 ms CreateObjectMapping: 0.074400 ms MarkObjects: 2.458900 ms  DeleteObjects: 0.823800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.339 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.598 seconds
-Domain Reload Profiling: 935ms
-	BeginReloadAssembly (117ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (7ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (27ms)
-	RebuildCommonClasses (26ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (21ms)
-	LoadAllAssembliesAndSetupDomain (164ms)
-		LoadAssemblies (206ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (15ms)
-			TypeCache.Refresh (6ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (6ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (599ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (299ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (25ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (38ms)
-			ProcessInitializeOnLoadAttributes (204ms)
-			ProcessInitializeOnLoadMethodAttributes (24ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 2.81 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3050.
-Memory consumption went from 123.2 MB to 119.8 MB.
-Total: 3.184000 ms (FindLiveObjects: 0.192300 ms CreateObjectMapping: 0.052800 ms MarkObjects: 2.181000 ms  DeleteObjects: 0.757100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Import Request.
-  Time since last request: 579.017786 seconds.
-  path: Assets/Resources/Scripts/cardGameScript/timer.cs
-  artifactKey: Guid(82eb7c6bbe41b1b4d91f5b5b7d1b0237) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Scripts/cardGameScript/timer.cs using Guid(82eb7c6bbe41b1b4d91f5b5b7d1b0237) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
- -> (artifact id: '50c597b9a8dc7006f32e0ba3530b06f6') in 0.010923 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.318 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.593 seconds
-Domain Reload Profiling: 910ms
-	BeginReloadAssembly (111ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (27ms)
-	RebuildCommonClasses (22ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (155ms)
-		LoadAssemblies (194ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (15ms)
-			TypeCache.Refresh (6ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (6ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (594ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (287ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (26ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (43ms)
-			ProcessInitializeOnLoadAttributes (190ms)
-			ProcessInitializeOnLoadMethodAttributes (21ms)
-			AfterProcessingInitializeOnLoad (4ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 2.58 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2503 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3054.
-Memory consumption went from 122.9 MB to 119.6 MB.
-Total: 3.454800 ms (FindLiveObjects: 0.191500 ms CreateObjectMapping: 0.055400 ms MarkObjects: 2.483700 ms  DeleteObjects: 0.723300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.355 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.609 seconds
-Domain Reload Profiling: 962ms
-	BeginReloadAssembly (121ms)
+- Finished resetting the current domain, in  0.643 seconds
+Domain Reload Profiling: 949ms
+	BeginReloadAssembly (110ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (9ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (25ms)
-	RebuildCommonClasses (26ms)
+	RebuildCommonClasses (19ms)
 	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (173ms)
-		LoadAssemblies (217ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (17ms)
-			TypeCache.Refresh (6ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (7ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (610ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (295ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (28ms)
-			SetLoadedEditorAssemblies (4ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (41ms)
-			ProcessInitializeOnLoadAttributes (192ms)
-			ProcessInitializeOnLoadMethodAttributes (25ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 2.75 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3058.
-Memory consumption went from 123.2 MB to 119.8 MB.
-Total: 3.539100 ms (FindLiveObjects: 0.177000 ms CreateObjectMapping: 0.038400 ms MarkObjects: 2.536200 ms  DeleteObjects: 0.786300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.302 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.630 seconds
-Domain Reload Profiling: 930ms
-	BeginReloadAssembly (109ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (27ms)
-	RebuildCommonClasses (21ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (19ms)
-	LoadAllAssembliesAndSetupDomain (143ms)
-		LoadAssemblies (187ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (7ms)
-			TypeCache.Refresh (3ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (630ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (315ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (28ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (45ms)
-			ProcessInitializeOnLoadAttributes (210ms)
-			ProcessInitializeOnLoadMethodAttributes (23ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 3.43 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3062.
-Memory consumption went from 123.2 MB to 119.8 MB.
-Total: 3.533900 ms (FindLiveObjects: 0.273900 ms CreateObjectMapping: 0.073000 ms MarkObjects: 2.412900 ms  DeleteObjects: 0.773000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
-  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.311 seconds
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.626 seconds
-Domain Reload Profiling: 935ms
-	BeginReloadAssembly (117ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (9ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (28ms)
-	RebuildCommonClasses (21ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (144ms)
-		LoadAssemblies (194ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (152ms)
+		LoadAssemblies (197ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
 		AnalyzeDomain (7ms)
 			TypeCache.Refresh (4ms)
 				TypeCache.ScanAssembly (0ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (3ms)
-	FinalizeReload (626ms)
+	FinalizeReload (643ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (302ms)
+		SetupLoadedEditorAssemblies (327ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (27ms)
+			InitializePlatformSupportModulesInManaged (26ms)
 			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (46ms)
-			ProcessInitializeOnLoadAttributes (199ms)
-			ProcessInitializeOnLoadMethodAttributes (22ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (220ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
 			AfterProcessingInitializeOnLoad (4ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (9ms)
-Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
 Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
-Refreshing native plugins compatible for Editor in 3.25 ms, found 3 plugins.
+Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 2.78 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3066.
-Memory consumption went from 123.2 MB to 119.8 MB.
-Total: 3.704000 ms (FindLiveObjects: 0.194300 ms CreateObjectMapping: 0.049800 ms MarkObjects: 2.661300 ms  DeleteObjects: 0.797500 ms)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3033.
+Memory consumption went from 118.8 MB to 115.4 MB.
+Total: 3.528600 ms (FindLiveObjects: 0.200400 ms CreateObjectMapping: 0.069400 ms MarkObjects: 2.364500 ms  DeleteObjects: 0.893200 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/MonauralBeatController.cs: 43975d7583fe088df3baf38e2d5fc4b0 -> 
   custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/timeControl.cs: d58224f98c8985d2a8c52a3d2b2236a1 -> 
   custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/Demo_FreeCam.cs: 4b2f37dcaf4b64981991393c1397d03c -> 
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
   custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/Dialogue.cs: c1f6e707b10a0c8d8ad1557f1dbdeda0 -> 
-  custom:scripting/monoscript/fileName/GameManager.cs: 9933fbcc6190e2a9171c2ec8808a053e -> 
-  custom:scripting/monoscript/fileName/Prefab Manager.cs: 287e6681718223a71142396783d30255 -> 
-  custom:scripting/monoscript/fileName/scoreManager.cs: 4e10b7ee44cefbd83bab8a8ff45a2d2e -> 
-  custom:scripting/monoscript/fileName/BrainsLevelUpperEditor.cs: e2881d46b5a6ab4fce87032f570b9a1d -> 
   custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/DialogueManager.cs: 2dcb33d5ca63a35e90533ce3223d831c -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/coinManager.cs: e86abcb9c27a48e6f1736d39c5cf7619 -> 
-  custom:scripting/monoscript/fileName/BeatController.cs: e5aacbbd9e072bc9bcf29d6b40060893 -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/obstacleMovement.cs: 4e49763a8aa011bd9d421e7e8bd2983a -> 
-  custom:scripting/monoscript/fileName/DialogueTtigger.cs: 291194eab59d1588a83bc59adfe0c916 -> 
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/BrainBeat.cs: 6475ccf5f35335ae8a183981107eba25 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/BinauralBeat.cs: 95241ba944c5370dabce0a04c374a70b -> 
   custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
-  custom:scripting/monoscript/fileName/Card.cs: deb9a75bf4c3da5315f6ff12cfb12694 -> 
-  custom:scripting/monoscript/fileName/Demo_TurningAround.cs: 9d68750fa4869b8fd6d7a0e3b1544925 -> 
   custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/playerController.cs: 8a36541facae464d3638fd14fa5b7208 -> 
-  custom:scripting/monoscript/fileName/GameOverScene.cs: 83f8a18bfc87cba1ecaf409da8617476 -> 
-  custom:scripting/monoscript/fileName/BinauralBeatController.cs: 5239b17d1c5ebb980512bb47c5357bea -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: c5e0a34dbc5f43c038ec340c33c791e1 -> 
-  custom:scripting/monoscript/fileName/ComboFolloewPlayer.cs: 9c34c001cedd3efb7ec6c2e094e8fb3e -> 
-  custom:scripting/monoscript/fileName/ScorePanelManager.cs: 1197aa037349707445db564ee811f8ba -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 175755a9341572340338b2151bdb79d4 -> 
-  custom:scripting/monoscript/fileName/backgroundScroller.cs: fa22ecd9f9df59a811cd0476f1a5da89 -> 
-  custom:scripting/monoscript/fileName/obstacleManager.cs: 9afe5252346d3953f357371cba1faa5c -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
   custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/timer.cs: b152fe5643a351b2071d8ede631d114c -> 
-  custom:scripting/monoscript/fileName/MonauralBeat.cs: 9ff8315720ef876c1c48f8c6a59c76de -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.440 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.842 seconds
+Domain Reload Profiling: 1280ms
+	BeginReloadAssembly (146ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (28ms)
+	LoadAllAssembliesAndSetupDomain (218ms)
+		LoadAssemblies (286ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (843ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (413ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (38ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (56ms)
+			ProcessInitializeOnLoadAttributes (274ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 3.07 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2504 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3037.
+Memory consumption went from 118.8 MB to 115.4 MB.
+Total: 4.781000 ms (FindLiveObjects: 0.347500 ms CreateObjectMapping: 0.115200 ms MarkObjects: 3.214800 ms  DeleteObjects: 1.102700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Import Request.
+  Time since last request: 1014.187740 seconds.
+  path: Assets/Resources/Images/herbs/1.png
+  artifactKey: Guid(e244d8dafc17df349a251ea655a9042d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/herbs/1.png using Guid(e244d8dafc17df349a251ea655a9042d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '968d15fe736937bb2e5b7f432c405832') in 0.111162 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Resources/Images/coinGame/1.png
+  artifactKey: Guid(4920b177618f290479f3270fc009c6bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/coinGame/1.png using Guid(4920b177618f290479f3270fc009c6bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1d92db3739595a44b51e182df811e2e8') in 0.027457 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resources/Images/coinGame/2.png
+  artifactKey: Guid(cede09f8a9649a046a85348b68a72821) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/coinGame/2.png using Guid(cede09f8a9649a046a85348b68a72821) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e96254616906cd1e1b71608e97d51075') in 0.023249 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resources/Images/others/3.png
+  artifactKey: Guid(a08f956249497ef48b5aeee1f7c3241b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/others/3.png using Guid(a08f956249497ef48b5aeee1f7c3241b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd11867de240b0180f97f1479a5954c59') in 0.018716 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 7.538351 seconds.
+  path: Assets/Resources/Images/herbs/9.png
+  artifactKey: Guid(07d9174560a767242bb75194376556bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/herbs/9.png using Guid(07d9174560a767242bb75194376556bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b396200827a311c89638117e36acd80a') in 0.025046 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resources/Images/coinGame/bullet.png
+  artifactKey: Guid(5fb36be1de20bd94fbc9105425ff3cdd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/coinGame/bullet.png using Guid(5fb36be1de20bd94fbc9105425ff3cdd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '760f77d2d8b2c412d21254910617de18') in 0.024714 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Images/coinGame/back_btn.png
+  artifactKey: Guid(58c5572dc8972dc458655082f43bf8e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/coinGame/back_btn.png using Guid(58c5572dc8972dc458655082f43bf8e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '03d743641734e9ce5be49631610d5193') in 0.031914 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 1.451124 seconds.
+  path: Assets/Resources/Images/coinGame/bush1_r.png
+  artifactKey: Guid(ba6bcb27c180c484c9617251fa9c43b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/coinGame/bush1_r.png using Guid(ba6bcb27c180c484c9617251fa9c43b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c2117c735084389be7d2ca6dbfb57fdf') in 0.046180 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 6.996397 seconds.
+  path: Assets/Resources/Images/coinGame/bush2_r.png
+  artifactKey: Guid(370f08e57f9e5564c8c3a669cb8f8d01) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Images/coinGame/bush2_r.png using Guid(370f08e57f9e5564c8c3a669cb8f8d01) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c98b11243a7c2feec2afd712652e5dfa') in 0.028597 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.344 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.657 seconds
+Domain Reload Profiling: 1000ms
+	BeginReloadAssembly (115ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (178ms)
+		LoadAssemblies (228ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (8ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (658ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (331ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (29ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (50ms)
+			ProcessInitializeOnLoadAttributes (221ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Shader 'Vefects/SH_Vefects_VFX_URP_Trail_Distortion': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/_Vefects_/SH_Vefects_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Billboard_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader '/Vefects/SH_Vefects_Extra_Grid_01': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Vefects/SH_Vefects_URP_VFX_Character_Showoff': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Refreshing native plugins compatible for Editor in 3.47 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2503 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (3.4 MB). Loaded Objects now: 3060.
+Memory consumption went from 122.9 MB to 119.5 MB.
+Total: 4.299900 ms (FindLiveObjects: 0.240000 ms CreateObjectMapping: 0.139100 ms MarkObjects: 3.065500 ms  DeleteObjects: 0.854100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: e504952e18aa3c58152c36c1ad251e6a -> 175755a9341572340338b2151bdb79d4
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: 因為執行緒結束或應用程式要求，所以已中止 I/O 操作。
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

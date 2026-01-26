@@ -31,6 +31,8 @@ public class playerController : MonoBehaviour
     private int currentLives;
     private bool isInvincible;
 
+
+
     private Vector3 spawnPos;
 
     private void Awake()
@@ -38,6 +40,7 @@ public class playerController : MonoBehaviour
         Instance = this;
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
+
 
         // ⭐ 核心設定：Dynamic + 無重力
         rb.bodyType = RigidbodyType2D.Dynamic;
@@ -56,6 +59,7 @@ public class playerController : MonoBehaviour
 
     private void Update()
     {
+                if (GameManager.IsPaused) return;
         if (timer.Instance == null || !timer.Instance.played)
             return;
 
@@ -65,43 +69,70 @@ public class playerController : MonoBehaviour
         ).normalized;
     }
 
-    private void FixedUpdate()
+private void FixedUpdate()
+{
+    if (GameManager.IsPaused)
     {
-        rb.velocity = moveInput * moveSpeed;
+        rb.velocity = Vector2.zero;
+        return;
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    rb.velocity = moveInput * moveSpeed;
+}
+
+
+
+private void OnTriggerEnter2D(Collider2D other)
+{
+    Debug.Log("Hit: " + other.name);
+    if (GameManager.IsPaused) return;
+
+    if (other.CompareTag("Coin"))
     {
-        if (other.CompareTag("Coin"))
-        {
-            scoreManager.Instance.AddCoin();
-            Destroy(other.gameObject);
-        }
+        scoreManager.Instance.AddCoin();
+        Destroy(other.gameObject);
+        return;
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    if (other.CompareTag("Obstacle"))
     {
-        if (collision.collider.CompareTag("Obstacle"))
-        {
-            if (isInvincible) return;
-            StartCoroutine(Hit());
-        }
+        if (isInvincible) return;
+        StartCoroutine(Hit());
     }
+}
 
-    IEnumerator Hit()
+
+private void OnCollisionEnter2D(Collision2D collision)
+{
+    if (collision.collider.CompareTag("Wall"))
     {
-        isInvincible = true;
-
-        if (anim) anim.Play(hitAnim, -1, 0f);
-
-        LoseLife();
-
-        col.enabled = false;
-        yield return new WaitForSeconds(invincibleDuration);
-        col.enabled = true;
-
-        isInvincible = false;
+        // 牆壁只負責阻擋，不寫任何程式
+        return;
     }
+}
+
+
+
+IEnumerator Hit()
+{
+    isInvincible = true;
+
+    if (anim)
+        anim.Play(hitAnim, -1, 0f);
+
+    LoseLife();
+
+    // 無敵期間：關掉 Collider
+    col.enabled = false;
+
+    yield return new WaitForSeconds(invincibleDuration);
+
+    col.enabled = true;
+    isInvincible = false;
+}
+
+
+
 
     void LoseLife()
     {

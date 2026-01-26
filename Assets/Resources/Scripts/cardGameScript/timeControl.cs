@@ -4,6 +4,7 @@ using UnityEngine.UI;
 public class timeControl : MonoBehaviour
 {
     public static timeControl Instance;
+    public bool isPaused { get; private set; }
 
     [Header("Time Settings")]
     [SerializeField] private float startTime = 40f;
@@ -26,22 +27,22 @@ public class timeControl : MonoBehaviour
         ResetTime();
     }
 
-    private void Update()
+private void Update()
+{
+    if (!played || isPaused) return;
+
+    currentTime -= Time.deltaTime;
+
+    if (currentTime <= 0f)
     {
-        if (!played) return;
-
-        currentTime -= Time.deltaTime;
-
-        if (currentTime <= 0f)
-        {
-            currentTime = 0f;
-            UpdateUI();
-            TimeUp();
-            return;
-        }
-
+        currentTime = 0f;
         UpdateUI();
+        TimeUp();
+        return;
     }
+
+    UpdateUI();
+}
 
     private void UpdateUI()
     {

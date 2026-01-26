@@ -1,29 +1,42 @@
 using UnityEngine;
 
+[RequireComponent(typeof(Rigidbody2D))]
 public class obstacleMovement : MonoBehaviour
 {
-    public GameObject obstaclePrefab;
-    public float spawnInterval = 1.5f;
+    public float moveSpeed = 3f;
+    public string wallTag = "Wall";
 
-    private void Start()
+    private Rigidbody2D rb;
+
+    private void Awake()
     {
-        InvokeRepeating(nameof(Spawn), 1f, spawnInterval);
+        rb = GetComponent<Rigidbody2D>();
+        rb.gravityScale = 0f;
+        rb.freezeRotation = true;
     }
 
-    void Spawn()
+    private void FixedUpdate()
     {
-        if (!timer.Instance.played) return;
+        if (GameManager.IsPaused) 
+        {
+            rb.velocity = Vector2.zero;
+            return;
+        }
 
-        Vector3 pos = Camera.main.ViewportToWorldPoint(
-            new Vector3(Random.value, 1.1f, 0)
-        );
-        pos.z = 0;
+        if (timer.Instance == null || !timer.Instance.played)
+        {
+            rb.velocity = Vector2.zero;
+            return;
+        }
 
-        Instantiate(obstaclePrefab, pos, Quaternion.identity);
+        rb.velocity = Vector2.down * moveSpeed;
     }
 
-    private void OnDisable()
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        CancelInvoke();
+        if (collision.collider.CompareTag(wallTag))
+        {
+            Destroy(gameObject);
+        }
     }
 }

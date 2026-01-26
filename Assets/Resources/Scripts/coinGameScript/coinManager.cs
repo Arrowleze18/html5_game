@@ -30,6 +30,9 @@ public class coinManager : MonoBehaviour
         // 改成協程，等待倒數結束後才開始 Spawn
         StartCoroutine(WaitForCountdownAndStart());
     }
+    private void Update(){
+        if (GameManager.IsPaused) return;
+    }
 
     IEnumerator WaitForCountdownAndStart()
     {

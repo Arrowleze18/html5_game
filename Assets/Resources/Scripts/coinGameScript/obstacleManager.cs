@@ -20,6 +20,9 @@ public class obstacleManager : MonoBehaviour
         if (parent == null) parent = transform;
         StartCoroutine(WaitForCountdownAndStart());
     }
+    private void Update(){
+        if (GameManager.IsPaused) return;
+    }
 
     IEnumerator WaitForCountdownAndStart()
     {
@@ -52,5 +55,16 @@ public class obstacleManager : MonoBehaviour
         Destroy(gameObject);
     }
 }
+
+public void StopSpawn()
+{
+    CancelInvoke(nameof(SpawnObstacle));
+}
+
+public void ResumeSpawn()
+{
+    InvokeRepeating(nameof(SpawnObstacle), 0f, spawnInterval);
+}
+
 
 }

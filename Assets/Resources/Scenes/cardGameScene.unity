@@ -809,9 +809,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 879429723}
         m_TargetAssemblyTypeName: timeControl, Assembly-CSharp
-        m_MethodName: stopTime
+        m_MethodName: StopGameTime
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2544,7 +2544,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13a4db215b12d544cad15255a20f178f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  startTime: 40
+  startTime: 60
   timeText: {fileID: 888660055}
   played: 0
 --- !u!1 &888660053
@@ -3563,8 +3563,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c49bbd20704c8940808b9ea9c2555ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  scorePanelManager: {fileID: 0}
-  successAnim: {fileID: 0}
+  scorePanelManager: {fileID: 374973576}
+  successAnim: {fileID: 1661194097}
   positions:
   - {fileID: 838902686}
   - {fileID: 1802367548}
@@ -3590,7 +3590,17 @@ MonoBehaviour:
   cardComparison: []
   cardSave: []
   matchedCardCount: 0
-  allRewardSprites: []
+  allRewardSprites:
+  - {fileID: 21300000, guid: e244d8dafc17df349a251ea655a9042d, type: 3}
+  - {fileID: 21300000, guid: 5e048ff07a3331f4a92145ec696014e9, type: 3}
+  - {fileID: 21300000, guid: 26c8a24dbc7ac334abe0780ecc1800a0, type: 3}
+  - {fileID: 21300000, guid: 1fb79002b5334fe4698e5e45fe34bdfd, type: 3}
+  - {fileID: 21300000, guid: b0e3957720df122428875389f7251d98, type: 3}
+  - {fileID: 21300000, guid: 1dbc0ac7f998634489cdb8a4528626ac, type: 3}
+  - {fileID: 21300000, guid: c397a85ceb5ba114680161f73834d14a, type: 3}
+  - {fileID: 21300000, guid: ece0380d839a85e48aa67bb89694bbcc, type: 3}
+  - {fileID: 21300000, guid: 07d9174560a767242bb75194376556bf, type: 3}
+  - {fileID: 21300000, guid: 671005cea3469ae41b9836bb99dc56c9, type: 3}
   playerOwnedSprites: []
 --- !u!4 &1298948740
 Transform:
@@ -4381,9 +4391,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 879429723}
         m_TargetAssemblyTypeName: timeControl, Assembly-CSharp
-        m_MethodName: keepTime
+        m_MethodName: StartGameTime
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

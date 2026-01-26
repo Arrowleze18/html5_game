@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 6948820702346026534}
   - component: {fileID: 2314049558015352034}
   - component: {fileID: 624354414022331251}
-  - component: {fileID: 2911065198324996005}
-  m_Layer: 5
+  - component: {fileID: -4689289928665754429}
+  m_Layer: 8
   m_Name: obstacle
   m_TagString: Obstacle
   m_Icon: {fileID: 0}
@@ -121,7 +121,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: -27.903229, y: 32.387665}
@@ -137,7 +137,7 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 208.557, y: 247.55838}
   m_EdgeRadius: 0
---- !u!50 &2911065198324996005
+--- !u!50 &-4689289928665754429
 Rigidbody2D:
   serializedVersion: 4
   m_ObjectHideFlags: 0

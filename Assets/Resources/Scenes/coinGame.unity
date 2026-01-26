@@ -1308,9 +1308,20 @@ MonoBehaviour:
   m_GameObject: {fileID: 876885304}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9da0fcdfdd8fa9c43be15306f4096ff5, type: 3}
+  m_Script: {fileID: 11500000, guid: 2c49bbd20704c8940808b9ea9c2555ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  scorePanelManager: {fileID: 0}
+  successAnim: {fileID: 0}
+  positions: []
+  cardToBePutIn: 
+  cardComparison: []
+  cardSave: []
+  matchedCardCount: 0
+  allRewardSprites: []
+  playerOwnedSprites: []
+  gameOverUI: {fileID: 1055754607}
+  obstacleManagerInstance: {fileID: 280544333}
 --- !u!1 &915190956
 GameObject:
   m_ObjectHideFlags: 0
@@ -1845,8 +1856,6 @@ MonoBehaviour:
   coinText: {fileID: 346101974}
   gameSceneRoot: {fileID: 2583276279480520747}
   startSceneRoot: {fileID: 5772902875791343876}
-  gameOverPanel: {fileID: 1055754607}
-  startSceneAnimator: {fileID: 5772902875791343872}
 --- !u!1 &1070326430
 GameObject:
   m_ObjectHideFlags: 0
@@ -2098,9 +2107,9 @@ GameObject:
   - component: {fileID: 1123058121}
   - component: {fileID: 1123058122}
   - component: {fileID: 1123058123}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2139,13 +2148,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   moveSpeed: 5
   baseCoinScore: 100
-  obstaclePenalty: -200
   lifeToggles:
   - {fileID: 955407676}
   - {fileID: 1070326432}
   - {fileID: 2104209675}
   anim: {fileID: 1123058123}
-  dieAnimName: dieAnim
+  hitAnim: dieAnim
   invincibleDuration: 1
 --- !u!114 &1123058119
 MonoBehaviour:
@@ -2821,7 +2829,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: -962.2428, y: 3.9140625}
@@ -2847,7 +2855,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1568981270}
   - component: {fileID: 1568981271}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: Trail
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3198,6 +3206,87 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scrollSpeed: 2
   resetHeight: 6
+--- !u!1 &1627531042
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1627531043}
+  - component: {fileID: 1627531044}
+  m_Layer: 5
+  m_Name: collider_wall (3)
+  m_TagString: Wall
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1627531043
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1627531042}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1889157539}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 990}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!61 &1627531044
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1627531042}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -2.4993286, y: -487.52716}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1934.4957, y: 90.68689}
+  m_EdgeRadius: 0
 --- !u!1 &1663205933
 GameObject:
   m_ObjectHideFlags: 0
@@ -3317,7 +3406,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: -2.4993286, y: -487.52716}
@@ -3460,12 +3549,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scoreText: {fileID: 442669249}
   comboText: {fileID: 136656275}
-  <score>k__BackingField: 0
-  <comboCount>k__BackingField: 0
   comboDuration: 1.5
-  audioSource: {fileID: 0}
-  addScoreSound: {fileID: 0}
-  resetComboSound: {fileID: 0}
 --- !u!1 &1833069509
 GameObject:
   m_ObjectHideFlags: 0
@@ -3583,6 +3667,7 @@ RectTransform:
   - {fileID: 1556601680}
   - {fileID: 2139036851}
   - {fileID: 1679749144}
+  - {fileID: 1627531043}
   - {fileID: 244583237}
   - {fileID: 1932312054}
   - {fileID: 700993188}
@@ -4098,7 +4183,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 877.26514, y: 3.9140625}
@@ -4298,12 +4383,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 82eb7c6bbe41b1b4d91f5b5b7d1b0237, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  countdownFinished: 0
-  startTime: 40
-  currentTime: 0
-  played: 0
-  countdownText: {fileID: 2583276278679391345}
   countDownAnim: {fileID: 0}
+  countdownText: {fileID: 2583276278679391345}
 --- !u!95 &66853069067254622
 Animator:
   serializedVersion: 5
@@ -14272,7 +14353,7 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 2583276278689571965}
         m_TargetAssemblyTypeName: timeControl, Assembly-CSharp
-        m_MethodName: stopTime
+        m_MethodName: StopGameTime
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -14468,12 +14549,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13a4db215b12d544cad15255a20f178f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  initialTime: 30
-  currentTime: 30
-  countdownText: {fileID: 2583276278679391345}
+  startTime: 40
+  timeText: {fileID: 2583276278679391345}
   played: 0
-  countdownFinished: 0
-  gameOverUI: {fileID: 1055754607}
 --- !u!224 &2583276278689571966
 RectTransform:
   m_ObjectHideFlags: 0
@@ -24549,7 +24627,7 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 2583276278689571965}
         m_TargetAssemblyTypeName: timeControl, Assembly-CSharp
-        m_MethodName: keepTime
+        m_MethodName: StartGameTime
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
