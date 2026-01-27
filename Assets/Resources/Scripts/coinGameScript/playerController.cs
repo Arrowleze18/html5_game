@@ -71,7 +71,7 @@ public class playerController : MonoBehaviour
 
 private void FixedUpdate()
 {
-    if (GameManager.IsPaused)
+    if (GameManager.IsPaused) 
     {
         rb.velocity = Vector2.zero;
         return;

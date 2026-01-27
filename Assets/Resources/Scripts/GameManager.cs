@@ -47,6 +47,10 @@ public class GameManager : MonoBehaviour
     public List<Sprite> allRewardSprites;
     public List<Sprite> playerOwnedSprites = new List<Sprite>();
 
+    /* =========================================================
+     * coinGame ─ 吃金幣遊戲完整結構（完全保留）
+     * ========================================================= */
+
     private void Start()
     {
         // ⚠️ cardGame 才需要
@@ -260,6 +264,7 @@ public class GameManager : MonoBehaviour
 
         if (gameOverUI != null)
             gameOverUI.SetActive(true);
+                IsPaused = true;
     }
 
     public void ResetGame()
@@ -279,25 +284,15 @@ public class GameManager : MonoBehaviour
             obstacleManagerInstance.StopSpawn();
     }
 
-    public void PauseGame()
-    {
-        IsPaused = true;
+public void PauseGame()
+{
+    IsPaused = true;
+    Time.timeScale = 0f;   // 真正的世界停止
+}
 
-        if (timeControl.Instance != null)
-            timeControl.Instance.StopGameTime();
-
-        if (obstacleManagerInstance != null)
-            obstacleManagerInstance.StopSpawn();
-    }
-
-    public void ResumeGame()
-    {
-        IsPaused = false;
-
-        if (timeControl.Instance != null)
-            timeControl.Instance.StartGameTime();
-
-        if (obstacleManagerInstance != null)
-            obstacleManagerInstance.ResumeSpawn();
-    }
+public void ResumeGame()
+{
+    IsPaused = false;
+    Time.timeScale = 1f;   // 世界繼續
+}
 }

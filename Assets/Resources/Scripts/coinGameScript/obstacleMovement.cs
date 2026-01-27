@@ -13,11 +13,12 @@ public class obstacleMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         rb.gravityScale = 0f;
         rb.freezeRotation = true;
+        rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
     }
 
     private void FixedUpdate()
     {
-        if (GameManager.IsPaused) 
+        if (GameManager.IsPaused)
         {
             rb.velocity = Vector2.zero;
             return;

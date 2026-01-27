@@ -14,6 +14,8 @@ public class obstacleManager : MonoBehaviour
     [Range(0f, 1f)] public float maxY = 1.0f;
 
     public Transform parent;
+    bool spawning = false;
+
 
     private void Start()
     {
@@ -29,11 +31,15 @@ public class obstacleManager : MonoBehaviour
         while (timer.Instance == null || !timer.Instance.countdownFinished)
             yield return null;
 
+        spawning = true;
         InvokeRepeating(nameof(SpawnObstacle), 0f, spawnInterval);
     }
 
     void SpawnObstacle()
     {
+        if (!spawning) return;
+        if (GameManager.IsPaused) return;
+
         if (Random.value > spawnChance || Camera.main == null) return;
 
         float randomX = Random.Range(minX, maxX);
