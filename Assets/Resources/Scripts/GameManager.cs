@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -11,14 +12,14 @@ public class GameManager : MonoBehaviour
     public static bool IsPaused = false;
 
     private void Awake()
+{
+    if (Instance != null && Instance != this)
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
-        Instance = this;
+        Destroy(gameObject);
+        return;
     }
+    Instance = this;
+}
 
     /* =========================================================
      * cardGame ─ 翻牌遊戲完整結構（完全保留）
@@ -294,5 +295,20 @@ public void ResumeGame()
 {
     IsPaused = false;
     Time.timeScale = 1f;   // 世界繼續
+}
+public void RetryGame()
+{
+    Time.timeScale = 1f;
+    IsPaused = false;
+
+    Scene current = SceneManager.GetActiveScene();
+    SceneManager.LoadScene(current.name);
+}
+public void GoHome(string homeSceneName)
+{
+    Time.timeScale = 1f;
+    IsPaused = false;
+
+    SceneManager.LoadScene(homeSceneName);
 }
 }
